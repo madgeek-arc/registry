@@ -46,7 +46,7 @@ These docs describe `master` (4.3.x). `version/5.0.0` is the Spring Boot 4 line.
 
 ```bash
 mvn -DskipTests -Ddependency-check.skip=true install
-java -jar registry-service/target/RegistryService-4.3.2-SNAPSHOT.jar \
+java -jar registry-service/target/RegistryService-<version>.jar \
   --spring.config.additional-location=file:./application.properties
 ```
 

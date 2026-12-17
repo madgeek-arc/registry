@@ -20,7 +20,7 @@ mvn -B -Ddependency-check.skip=true test
 mvn -B -Ddependency-check.skip=true -pl registry-starter-service test -Dtest=ResourceServiceImplTest
 ```
 
-Result at `5a05baf`: 46 tests, 0 failures, 0 errors. No external services are needed.
+No external services are needed.
 
 ## Not covered
 

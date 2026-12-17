@@ -17,8 +17,6 @@ mvn -pl registry-service -am -DskipTests -Ddependency-check.skip=true package
 java -jar registry-service/target/RegistryService-<version>.jar --spring.config.additional-location=file:./application.properties
 ```
 
-Verified: `mvn verify -Ddependency-check.skip=true` passes at `5a05baf` (46 tests).
-
 ## Local dependencies
 
 - PostgreSQL with `tablefunc` available (the standard `postgres` images include contrib).
